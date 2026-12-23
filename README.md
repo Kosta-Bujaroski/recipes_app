@@ -1,9 +1,15 @@
 # Лабораториска вежба 2 - Рецепти (Flutter, TheMealDB)
 
 ## Стартување
+```bash
+flutter create .
 flutter pub get
-
 flutter run
+```
+За Android, во `android/app/src/main/AndroidManifest.xml`, над `<application`, додадете:
+```xml
+<uses-permission android:name="android.permission.INTERNET"/>
+```
 
 ## Screenshots
 
